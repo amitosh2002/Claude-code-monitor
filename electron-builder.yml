@@ -1,0 +1,39 @@
+appId: com.claudecodemonitor.app
+productName: Claude Code Monitor
+copyright: Copyright © 2026 Amitosh Kumar
+directories:
+  output: dist
+  buildResources: assets
+files:
+  - electron/**/*
+  - src/database/**/*
+  - src/monitor/**/*
+  - src/shared/**/*
+  - reporters/**/*
+  - scripts/hook-relay.js
+  - scripts/install-hooks.js
+  - scripts/uninstall-hooks.js
+  - dist-renderer/**/*
+  - assets/**/*
+  - package.json
+npmRebuild: false
+asarUnpack:
+  - scripts/hook-relay.js
+  - reporters/**/*
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: assets/icon.ico
+  signAndEditExecutable: true
+  artifactName: ClaudeCodeMonitor-Setup.exe
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Claude Code Monitor
+  uninstallDisplayName: Claude Code Monitor
+  deleteAppDataOnUninstall: false

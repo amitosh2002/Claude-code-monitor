@@ -1,0 +1,51 @@
+{
+  "name": "claude-code-monitor",
+  "version": "1.1.0",
+  "description": "Floating Windows desktop widget that monitors Claude Code sessions, live E2E/unit test progress, local dev servers and projects.",
+  "main": "electron/main.js",
+  "author": "Amitosh Kumar (https://github.com/amitosh2002)",
+  "license": "MIT",
+  "homepage": "https://github.com/amitosh2002/claude-code-monitor#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amitosh2002/claude-code-monitor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amitosh2002/claude-code-monitor/issues"
+  },
+  "keywords": [
+    "claude-code",
+    "electron",
+    "windows",
+    "desktop-widget",
+    "playwright",
+    "vitest",
+    "jest",
+    "test-runner",
+    "developer-tools",
+    "monitoring"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build:renderer": "node scripts/build-renderer.js",
+    "start": "npm run build:renderer && electron .",
+    "dev": "node scripts/build-renderer.js && electron .",
+    "test": "node --test tests/unit/*.test.js tests/integration/*.test.js",
+    "pack": "npm run build:renderer && electron-builder --dir",
+    "dist": "npm run build:renderer && electron-builder --win nsis"
+  },
+  "dependencies": {
+    "sql.js": "^1.17.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "34.5.8",
+    "electron-builder": "^25.1.8",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "sass": "^1.85.1",
+    "vite": "^6.2.0"
+  }
+}

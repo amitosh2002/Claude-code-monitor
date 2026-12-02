@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-renderer/
+out/
+
+# Local data
+*.db
+*.db-wal
+*.db-shm
+*.tmp
+
+# Logs & tooling
+npm-debug.log*
+yarn-error.log*
+coverage/
+.vscode/
+.idea/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
